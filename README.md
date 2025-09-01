@@ -18,11 +18,11 @@ Networker is a sleek and lightweight desktop widget that provides real-time netw
 
 **Dark Theme:**
 
-![Dark Theme](screenshots/dark_theme.png)
+![Dark Theme](screenshots/Dark.png)
 
 **Light Theme:**
 
-![Light Theme](screenshots/light_theme.png)
+![Light Theme](screenshots/Light.png)
 
 ## Installation
 

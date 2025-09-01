@@ -1,0 +1,55 @@
+Create a lightweight Python desktop application that displays comprehensive real-time network monitoring information in a sleek widget window. The application should include:
+Core Features:
+
+Real-time ping latency (to a configurable host like Google DNS 8.8.8.8)
+Current upload/download speeds with real-time, average, minimum, and maximum values
+Network interface status and active connection details
+Total data usage (sent/received since app started)
+Connection quality indicator with visual status
+
+Technical Requirements:
+
+Use the most lightweight Python GUI framework with best performance (consider customtkinter for modern styling, or tkinter with custom theming)
+Create a compact, always-on-top widget with smooth animations and modern design
+Update all network data every 1 second for real-time monitoring
+Minimal CPU usage and memory footprint optimization
+Cross-platform compatibility (Windows/Mac/Linux)
+
+Interface Design & UX/UI:
+
+Modern, sleek widget design (approximately 350x250 pixels)
+Contemporary dark theme with glassmorphism effects or gradient backgrounds
+Color-coded live indicators: Green (excellent), Yellow (good), Orange (fair), Red (poor)
+Typography: Clean, readable fonts with proper hierarchy
+Animated progress bars or circular progress indicators for speeds
+Smooth value transitions and hover effects
+Professional layout with proper spacing and alignment
+
+Data Display Requirements:
+For each network metric (ping, upload speed, download speed), show:
+
+Current (Real-time): Live updating values
+Average: Running average since application start
+Min: Minimum recorded value with timestamp
+Max: Maximum recorded value with timestamp
+Units clearly displayed (ms, Mbps, MB/GB)
+
+Advanced Features:
+
+Draggable window with snap-to-edge functionality
+Right-click context menu for settings (ping target, update interval, theme)
+System tray integration with mini-dashboard
+Data export to CSV with timestamps
+Network quality score calculation and display
+Bandwidth usage graphs (small sparkline charts)
+Error handling with user-friendly notifications
+
+Performance & Polish:
+
+Smooth animations and transitions
+Resource usage optimization
+Clean code architecture with proper error handling
+Setup instructions with minimal dependencies
+Professional tooltips and help text
+
+Provide complete, production-ready Python code with modern UI styling, all necessary imports, and comprehensive setup instructions.
